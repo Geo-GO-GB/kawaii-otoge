@@ -1,5 +1,5 @@
 # HOMEMADE RHYTHM GAME
-5キーのポップな音ゲー（ポップン／ビーマニ風）＋ オリジナル曲20曲
+5キーのポップな音ゲー（ポップン／ビーマニ風）＋ オリジナル曲23曲
 
 公開ページ：https://geo-go-gb.github.io/kawaii-otoge/
 
@@ -7,9 +7,9 @@
 1. ブラウザ（Chrome / Edge 推奨。Firefoxも可）で [公開ページ](https://geo-go-gb.github.io/kawaii-otoge/) をひらく。音・画像・フォントはページから読み込みます（ネット接続が必要です）。
 2. 最初の「♪ CLICK TO START ♪」でクリックかキー（ブラウザの決まりで、ユーザー操作のあとでないと音が出せないためのゲートです）。
 3. **タイトル**（タイトルBGMがループ）。メニューは回転式で、**START**（ゲーム）／ **JUKEBOX**（曲と歌詞を聴く）／ **CREDIT** ／ **遅延調整** ／ **設定** の5つ。↑↓やクリックで選んで Enter。
-4. **キャラクター選択**：←→で21キャラからえらんで Enter。選んだキャラはgoodポーズで反応します。
-   ライバルはその曲のキャラで固定（その曲のボーカル／担当キャラと同じ。キャラのカラーは ↑↓ で1〜4から選べて、同じキャラを選ぶと右側は対になるカラーのミラー対決になります。アコ（フェスver）を選んだときだけ例外）。ライバルのモーションはプレイヤーの判定の逆です（good→miss、miss→good、fever中はライバルがmiss）。
-5. **曲選択**：↑↓で20曲を切りかえ（端まで行くとループ）。選んだ曲のサビ／テーマがフェードイン→フェードアウトでくり返し試聴されます。タイトル・ジャンル・BPMと **EASY / NORMAL / HARD / EXPERT**（←→で切りかえ、**Lvとノーツ数つき**）を表示。Enter か **START!** で開始。
+4. **キャラクター選択**：←→で23キャラからえらんで Enter。選んだキャラはgoodポーズで反応します。
+   ライバルはその曲の担当キャラで固定（キャラのカラーは ↑↓ で1〜4から選べて、同じキャラを選ぶと右側は対になるカラーのミラー対決になります。アコ（フェスver）を選んだときだけ例外）。ライバルのモーションはプレイヤーの判定の逆です（good→miss、miss→good、fever中はライバルがmiss）。
+5. **曲選択**：↑↓で23曲を切りかえ（端まで行くとループ）。選んだ曲のサビ／テーマがフェードイン→フェードアウトでくり返し試聴されます。タイトル・ジャンル・BPMと **EASY / NORMAL / HARD / EXPERT**（←→で切りかえ、**Lvとノーツ数つき**）を表示。Enter か **START!** で開始。
 6. 上から落ちてくるノーツが判定ラインのマーカーに重なったらキーをたたく！
 
 | レーン | 1 | 2 | 3 | 4 | 5 |
@@ -51,15 +51,18 @@ Lvは、ノーツ密度（ピーク／平均）・同時押しの割合・縦連
 | HELLO, MUSE（ミュズ、BPM153.9） | Lv5（146ノーツ） | Lv11（323） | Lv28（641） | Lv34（680） |
 | Blrp Kwop Skrr（ガヤット、BPM160） | Lv8（180ノーツ） | Lv17（447） | Lv28（712） | Lv37（741） |
 | Leaf Fairy Seasons（ワカバ＆モミジ、BPM88） | Lv5（165ノーツ） | Lv15（438） | Lv40（779） | Lv50（843） |
-| 週末だけのステージ（アコ、BPM94） | Lv8（205ノーツ） | Lv12（350） | Lv18（564） | Lv20（594） |
+| 週末だけのステージ（アコ、BPM94） | Lv8（205ノーツ） | Lv12（350） | Lv19（564） | Lv20（594） |
 | このビートで蹴飛ばせ（アコ（フェスver）、BPM144.8） | Lv13（170ノーツ） | Lv17（256） | Lv23（436） | Lv29（481） |
 | 踊るように躱して（SHIZUKA、BPM134） | Lv7（117ノーツ） | Lv15（390） | Lv27（648） | Lv31（683） |
 | 駆け出そうよ（ノリコ、BPM114.84） | Lv8（114ノーツ） | Lv14（444） | Lv22（699） | Lv23（721） |
 | O Numen Altissimum ～ Ordo Astrelis（テオフィルス、BPM90） | Lv4（124ノーツ） | Lv10（305） | Lv19（491） | ― |
 | Run to the morning（旭 半太、BPM150） | Lv5（122ノーツ） | Lv14（464） | Lv31（916） | Lv42（1043） |
 | 眼球が潤う様な午後（じょじお、BPM120.2） | Lv6（98ノーツ） | Lv18（649） | Lv34（935） | Lv44（1062） |
-| Midnight Step（恵内ネムル、BPM136） | Lv5（91ノーツ） | Lv20（570） | Lv38（1048） | Lv49（1110） |
+| Midnight Step（恵内ネムル、BPM136） | Lv5（91ノーツ） | Lv21（570） | Lv47（1048） | Lv49（1110） |
 | PlayGround（Dapper B、BPM96.9） | Lv8（135ノーツ） | Lv18（377） | Lv29（573） | Lv42（593） |
+| Merry Christmas, Round & Round!（涼子＆アキラ、BPM112.5） | Lv13（212ノーツ） | Lv26（689） | Lv38（1001） | Lv45（1014） |
+| Quinta Más Al Bate（El Gucci & Morillo、BPM136） | Lv12（194ノーツ） | Lv28（804） | Lv38（968） | Lv43（1013） |
+| 踊れ！ファンキーナイト（眼球くん（仮）、BPM117.45） | Lv10（162ノーツ） | Lv24（643） | Lv38（944） | Lv43（1038） |
 
 ### 画面まわり
 - ポップでカラフルな配色（イエロー・ピンク・シアン・オレンジ・ライム＋ネイビーのフチと白）。ななめパネル、網点、切り抜き文字風ロゴ。FEVER中は背景が虹色に変化。デザインはオリジナルで、既存ゲームの素材やロゴは使っていません。
@@ -75,51 +78,54 @@ Lvは、ノーツ密度（ピーク／平均）・同時押しの割合・縦連
 - idle↔fever、win/lose への切りかわりは数フレームのクロスフェード。
 - 25・50・100・150・200・250コンボと FEVER突入でカットイン。
 
-## キャラクター（21キャラ）
-ケッティ（ケット・シーの王女さま）／ デビボ（小悪魔ロボのボーカリスト）／ ニコチン（けだるいヘビースモーカー）／ マイティ・タイフーン（南の島のレジェンドカリプソニアン）／ 夏目涼子（レコード好きの図書館司書）／ メタロット（にんじんの布教のためにヘドバンするメタル馬鹿）／ タクロヲ（某アイドルの大ファン。実は地球に調査にきた宇宙人）／ オボーさん（破戒僧）／ ミュズ（元気なAIアシスタント）／ ワカバ＆モミジ（若葉と紅葉の妖精コンビ）／ アコ（弦のないギターでエア弾き語り）／ アコ（フェスver）（先輩のステージを応援に来た休日モード）／ ガヤット（いたずら好きなグレムリン）／ SHIZUKA（無表情クールなアイドル）／ ノリコ（アーティストを目指す元気な女の子）／ テオフィルス（星律教の若き修道士）／ 旭 半太（朝焼けハンターのカメラマン）／ 恵内ネムル（なかなか眠れず、深夜にドライブしがちな女の子）／ Dapper B（おしゃれなレゲエDeeJay）／ じょじお（めっちゃドライアイ）／ 眼球くん（仮）（ダミーキャラ）
+## キャラクター（23キャラ）
+ケッティ（ケット・シーの王女さま）／ デビボ（小悪魔ロボのボーカリスト）／ ニコチン（けだるいヘビースモーカー）／ マイティ・タイフーン（南の島のレジェンドカリプソニアン）／ 夏目涼子（レコード好きの図書館司書）／ メタロット（にんじんの布教のためにヘドバンするメタル馬鹿）／ タクロヲ（某アイドルの大ファン。実は地球に調査にきた宇宙人）／ オボーさん（破戒僧）／ ミュズ（元気なAIアシスタント）／ ワカバ＆モミジ（若葉と紅葉の妖精コンビ）／ アコ（弦のないギターでエア弾き語り）／ アコ（フェスver）（先輩のステージを応援に来た休日モード）／ ガヤット（いたずら好きなグレムリン）／ SHIZUKA（無表情クールなアイドル）／ ノリコ（アーティストを目指す元気な女の子）／ テオフィルス（星律教の若き修道士）／ 旭 半太（朝焼けハンターのカメラマン）／ 恵内ネムル（なかなか眠れず、深夜にドライブしがちな女の子）／ Dapper B（おしゃれなレゲエDeeJay）／ じょじお（めっちゃドライアイ）／ 涼子＆アキラ（付き合いたてのカップル）／ El Gucci & Morillo（お酒と下ネタが好きな大人気デュオ）／ 眼球くん（仮）（ダミーキャラ）
 
-## 収録曲（20曲）
-- **ニャンニャン☆マジカル・スターライト!!** ／ マジカル・アイドルポップ ／ 173.5 BPM ／ 約2分24秒 ／ うた：ケッティ（Suno）／ ライバル：ケッティ ／ 作曲：Grok Bot／編曲・演奏：Suno
-- **デビボ☆フィーバー・ナイト!!** ／ ハッピー・ユーロビート ／ 173 BPM ／ 約3分 ／ うた：デビボ（Suno）／ ライバル：デビボ ／ 作曲：Grok Bot／編曲・演奏：Suno
+## 収録曲（23曲）
+- **ニャンニャン☆マジカル・スターライト!!** ／ マジカル・アイドルポップ ／ 173.5 BPM ／ 約2分24秒 ／ うた：AI生成（Suno）／ ライバル：ケッティ ／ 作曲：Grok Bot／編曲・演奏：Suno
+- **デビボ☆フィーバー・ナイト!!** ／ ハッピー・ユーロビート ／ 173 BPM ／ 約3分 ／ うた：AI生成（Suno）／ ライバル：デビボ ／ 作曲：Grok Bot／編曲・演奏：Suno
 - **けむりの輪っか（スモーク・リング）** ／ けだるいジャズ／ローファイ・ジャズホップ ／ 96 BPM（スウィング）／ 約2分5秒 ／ インスト ／ ライバル：ニコチン ／ 作曲・編曲：Grok Bot（プログラム合成）
-- **No No No (She Doh Want Meh)** ／ ビッグバンド・カリプソ ／ 130.92 BPM ／ 約2分37秒 ／ うた：マイティ・タイフーン（Suno）／ ライバル：マイティ・タイフーン ／ 作詞：Muse
-- **真夏のハイウェイ** ／ シティポップ ／ 133.93 BPM ／ 約3分32秒 ／ うた：夏目涼子（Suno）／ ライバル：夏目涼子 ／ 作詞：じょじお
-- **にんじんの刑** ／ にんじんメタル ／ 155 BPM ／ 約3分 ／ うた：メタロット（Suno）／ ライバル：メタロット ／ 作詞：じょじお
-- **全宇宙の愛をこめて** ／ オタク語り ／ 94.96 BPM ／ 約3分1秒 ／ うた：タクロヲ（Suno）／ ライバル：タクロヲ ／ 作詞：じょじお
-- **Bad Bad Monk** ／ 和風パンク ／ 184 BPM ／ 約1分25秒 ／ うた：オボーさん（Suno）／ ライバル：オボーさん ／ 作詞：じょじお
-- **HELLO, MUSE** ／ サイバーテクノ ／ 153.9 BPM ／ 約3分15秒 ／ うた：ミュズ（Suno）／ ライバル：ミュズ ／ 作詞：じょじお・ChatGPT・Muse
+- **No No No (She Doh Want Meh)** ／ ビッグバンド・カリプソ ／ 130.92 BPM ／ 約2分37秒 ／ うた：AI生成（Suno）／ ライバル：マイティ・タイフーン ／ 作詞：Muse
+- **真夏のハイウェイ** ／ シティポップ ／ 133.93 BPM ／ 約3分32秒 ／ うた：AI生成（Suno）／ ライバル：夏目涼子 ／ 作詞：じょじお
+- **にんじんの刑** ／ にんじんメタル ／ 155 BPM ／ 約3分 ／ うた：AI生成（Suno）／ ライバル：メタロット ／ 作詞：じょじお
+- **全宇宙の愛をこめて** ／ オタク語り ／ 94.96 BPM ／ 約3分1秒 ／ うた：AI生成（Suno）／ ライバル：タクロヲ ／ 作詞：じょじお
+- **Bad Bad Monk** ／ 和風パンク ／ 184 BPM ／ 約1分25秒 ／ うた：AI生成（Suno）／ ライバル：オボーさん ／ 作詞：じょじお
+- **HELLO, MUSE** ／ サイバーテクノ ／ 153.9 BPM ／ 約3分15秒 ／ うた：AI生成（Suno）／ ライバル：ミュズ ／ 作詞：じょじお・ChatGPT・Muse
 - **Blrp Kwop Skrr** ／ グレムリンパーティー ／ 160 BPM ／ 約2分39秒 ／ スキャット（歌詞なし）／ ライバル：ガヤット ／ 作曲・演奏：AI生成（モデル不明）
 - **Leaf Fairy Seasons** ／ アコースティック ／ 88 BPM ／ 約2分59秒 ／ インスト ／ ライバル：ワカバ＆モミジ ／ 作曲・演奏：AI生成（モデル不明）
-- **週末だけのステージ** ／ 弾き語りポップ ／ 94 BPM ／ 約3分38秒 ／ うた：アコ（AI生成／モデル不明）／ ライバル：アコ ／ 作詞：じょじお
-- **このビートで蹴飛ばせ** ／ 社畜っスカ！？ ／ 144.8 BPM ／ 約2分20秒 ／ うた：アコ（フェスver）（Suno）／ ライバル：アコ（フェスver）／ 作詞：じょじお
-- **踊るように躱して** ／ イタロアイドル ／ 134 BPM ／ 約3分10秒 ／ うた：SHIZUKA（Suno）／ ライバル：SHIZUKA ／ 作詞：Gemini
-- **駆け出そうよ** ／ ティーンエイジNJS ／ 114.84 BPM ／ 約4分 ／ うた：ノリコ（Suno）／ ライバル：ノリコ ／ 作詞：Gemini
-- **O Numen Altissimum ～ Ordo Astrelis** ／ 祈りの歌 ／ 90 BPM ／ 約3分14秒 ／ うた：テオフィルス（Suno）／ ライバル：テオフィルス ／ 作詞：Gemini（ラテン語／日本語訳つき）
-- **Run to the morning** ／ モーニングネオアコ ／ 150 BPM ／ 約3分30秒 ／ うた：旭 半太（Suno）／ ライバル：旭 半太 ／ 作詞：Gemini
-- **眼球が潤う様な午後** ／ X ／ 120.2 BPM ／ 約3分37秒 ／ うた：じょじお（Suno）／ ライバル：じょじお ／ 作詞：Grok（じょじおのXポストより）
-- **Midnight Step** ／ MIDNIGHT GARAGE ／ 136 BPM ／ 約3分48秒 ／ うた：恵内ネムル（Suno）／ ライバル：恵内ネムル ／ 作詞：Gemini
-- **PlayGround** ／ GAME INTRO RAGGA ／ 96.9 BPM ／ 約2分12秒 ／ うた：Dapper B（Suno）／ ライバル：Dapper B ／ 作詞：Gemini
+- **週末だけのステージ** ／ 弾き語りポップ ／ 94 BPM ／ 約3分38秒 ／ うた：AI生成（モデル不明）／ ライバル：アコ ／ 作詞：じょじお
+- **このビートで蹴飛ばせ** ／ 社畜っスカ！？ ／ 144.8 BPM ／ 約2分20秒 ／ うた：AI生成（Suno）／ ライバル：アコ（フェスver）／ 作詞：じょじお
+- **踊るように躱して** ／ イタロアイドル ／ 134 BPM ／ 約3分10秒 ／ うた：AI生成（Suno）／ ライバル：SHIZUKA ／ 作詞：Gemini
+- **駆け出そうよ** ／ ティーンエイジNJS ／ 114.84 BPM ／ 約4分 ／ うた：AI生成（Suno）／ ライバル：ノリコ ／ 作詞：Gemini
+- **O Numen Altissimum ～ Ordo Astrelis** ／ 祈りの歌 ／ 90 BPM ／ 約3分14秒 ／ うた：AI生成（Suno）／ ライバル：テオフィルス ／ 作詞：Gemini（ラテン語／日本語訳つき）
+- **Run to the morning** ／ モーニングネオアコ ／ 150 BPM ／ 約3分30秒 ／ うた：AI生成（Suno）／ ライバル：旭 半太 ／ 作詞：Gemini
+- **眼球が潤う様な午後** ／ X ／ 120.2 BPM ／ 約3分37秒 ／ うた：AI生成（Suno）／ ライバル：じょじお ／ 作詞：Grok（じょじおのXポストより）
+- **Midnight Step** ／ MIDNIGHT GARAGE ／ 136 BPM ／ 約3分48秒 ／ うた：AI生成（Suno）／ ライバル：恵内ネムル ／ 作詞：Gemini
+- **PlayGround** ／ GAME INTRO RAGGA ／ 96.9 BPM ／ 約2分12秒 ／ うた：AI生成（Suno）／ ライバル：Dapper B ／ 作詞：Gemini
+- **Merry Christmas, Round & Round!** ／ ブラックコンテンポラリー ／ 112.5 BPM ／ 約3分24秒 ／ うた：AI生成（Suno）／ ライバル：涼子＆アキラ ／ 作詞：Gemini
+- **Quinta Más Al Bate** ／ メレンゲ ／ 136 BPM ／ 約3分11秒 ／ うた：AI生成 ／ ライバル：El Gucci & Morillo ／ 作詞：Gemini・Claude
+- **踊れ！ファンキーナイト** ／ ファンク ／ 117.45 BPM ／ 約3分16秒 ／ うた：AI生成 ／ ライバル：眼球くん（仮） ／ 作詞：Gemini・Claude
 
 ## ファイル
 - 公開ページ：https://geo-go-gb.github.io/kawaii-otoge/
 - `index.html` … ゲーム本体（分割ビルド。素材は `assets/` から読み込みます）
 - `assets/` … 共通の音、フォント（woff2）、キャラアニメ、曲ごとの伴奏・キー音・試聴（OGG）
-- `licenses/` … フォント（Dela Gothic One / Anton / M PLUS Rounded 1c / Yusei Magic / Mochiy Pop One / Kaisei Opti / Yuji Syuku / Zen Maru Gothic / April Gothic One / DotGothic16 / Kiwi Maru / Reggae One / Zen Kurenaido / RocknRoll One / Shippori Mincho / Train One / Zen Old Mincho / Hina Mincho / Darumadrop One、いずれも SIL OFL 1.1）と HTS Voice Mei（CC BY 3.0）のライセンス全文
+- `licenses/` … フォント（Dela Gothic One / Anton / M PLUS Rounded 1c / Yusei Magic / Mochiy Pop One / Kaisei Opti / Yuji Syuku / Zen Maru Gothic / April Gothic One / DotGothic16 / Kiwi Maru / Reggae One / Zen Kurenaido / RocknRoll One / Shippori Mincho / Train One / Zen Old Mincho / Hina Mincho / Darumadrop One / Kaisei Decol、いずれも SIL OFL 1.1）と HTS Voice Mei（CC BY 3.0）のライセンス全文
 - `.nojekyll` … GitHub Pages 用
 
 ## つかった道具とライセンス
 曲はこのゲームのために新しく作ったもの（一部は Suno による AI 生成）で、既存曲のサンプルや SoundFont は使っていません。
 - **プログラミング**：Grok Bot（HTML5 Canvas + Web Audio API）
-- **Suno**（AI楽曲生成）… ケッティ／デビボ（Suno版の編曲・演奏・歌唱）、タイフーン、涼子、メタロット、タクロヲ、オボーさん、ミュズ、アコ（フェスver）、SHIZUKA、ノリコ、テオフィルス、旭 半太、じょじお、恵内ネムル、Dapper Bの各曲
+- **Suno**（AI楽曲生成）… 「ニャンニャン☆マジカル・スターライト!!」「デビボ☆フィーバー・ナイト!!」（Suno版の編曲・演奏・歌唱）、「No No No (She Doh Want Meh)」「真夏のハイウェイ」「にんじんの刑」「全宇宙の愛をこめて」「Bad Bad Monk」「HELLO, MUSE」「このビートで蹴飛ばせ」「踊るように躱して」「駆け出そうよ」「O Numen Altissimum ～ Ordo Astrelis」「Run to the morning」「眼球が潤う様な午後」「Midnight Step」「PlayGround」「Merry Christmas, Round & Round!」の各曲
 - **Python + NumPy / SciPy**（BSD）… ニコチン曲とタイトルBGM・効果音などのプログラム合成（作曲：Grok Bot）
 - **Vidu**（AI動画生成）… キャラクターアニメーションの原画生成
 - **librosa / soundfile / mido**、**FFmpeg + libvorbis**、**Playwright + Chrome**、**fontTools**、**Pillow**
-- **フォント**（いずれも SIL Open Font License 1.1）：**Dela Gothic One** ／ **Anton** ／ **M PLUS Rounded 1c**（タイトルロゴの「音」など／じょじお）／ **Yusei Magic**（ニコチン）／ **Mochiy Pop One**（マイティ・タイフーン）／ **Kaisei Opti**（夏目涼子）／ **Yuji Syuku**（メタロット）／ **Zen Maru Gothic**（タクロヲ／恵内ネムル）／ **April Gothic One**（オボーさん）／ **DotGothic16**（ミュズ）／ **Kiwi Maru**（ワカバ＆モミジ）／ **Reggae One**（ガヤット）／ **Zen Kurenaido**（アコ）／ **RocknRoll One**（アコ（フェスver））／ **Shippori Mincho**（SHIZUKA）／ **Train One**（ノリコ）／ **Zen Old Mincho**（テオフィルス）／ **Hina Mincho**（旭 半太）／ **Darumadrop One**（Dapper B）
+- **フォント**（いずれも SIL Open Font License 1.1）：**Dela Gothic One** ／ **Anton** ／ **M PLUS Rounded 1c**（タイトルロゴの「音」など／じょじお）／ **Yusei Magic**（ニコチン）／ **Mochiy Pop One**（マイティ・タイフーン）／ **Kaisei Opti**（夏目涼子）／ **Yuji Syuku**（メタロット）／ **Zen Maru Gothic**（タクロヲ／恵内ネムル）／ **April Gothic One**（オボーさん）／ **DotGothic16**（ミュズ）／ **Kiwi Maru**（ワカバ＆モミジ）／ **Reggae One**（ガヤット）／ **Zen Kurenaido**（アコ）／ **RocknRoll One**（アコ（フェスver））／ **Shippori Mincho**（SHIZUKA）／ **Train One**（ノリコ）／ **Zen Old Mincho**（テオフィルス）／ **Hina Mincho**（旭 半太）／ **Darumadrop One**（Dapper B）／ **Kaisei Decol**（El Gucci & Morillo）
 - キャラクターのデザインとハンドトゥーン・アニメ … このプロジェクト用に作ったオリジナル
 
 旧バージョンで使用したもの（現在の公開版では未使用）：
-- Voice: Hoshino Hanami ~AI❤dol~ (DiffSinger) by Lotte V – https://lottev.moe ／ Vocoder: AI❤dolGAN (OpenVPI NSF-HiFiGAN, CC BY-NC-SA 4.0) … ケッティ旧版の歌声
-- Voice: HTS Voice "Mei" © Nagoya Institute of Technology (CC BY 3.0)／ Open JTalk + WORLD … デビボ旧版の声
+- Voice: Hoshino Hanami ~AI❤dol~ (DiffSinger) by Lotte V – https://lottev.moe ／ Vocoder: AI❤dolGAN (OpenVPI NSF-HiFiGAN, CC BY-NC-SA 4.0) … 「ニャンニャン☆マジカル・スターライト!!」旧版の歌声
+- Voice: HTS Voice "Mei" © Nagoya Institute of Technology (CC BY 3.0)／ Open JTalk + WORLD … 「デビボ☆フィーバー・ナイト!!」旧版の声
 
 ## 注意・制限
 - フォントはこのゲームで使う文字だけを埋め込んでいます。
